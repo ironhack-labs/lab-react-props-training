@@ -14,6 +14,7 @@ function CreditCard({
         color,
     }) {
 
+    const expirationMonthToString = expirationMonth.toLocaleString();
     const imageLink = type === "Visa" ? Visa : MasterCard;
     const divStyle = {
         height: "170px",
@@ -57,7 +58,8 @@ function CreditCard({
             </div>
          
             <div className="expiration">
-                <span>Expires {expirationMonth}/{expirationYear}</span>
+                <span>
+                Expires {expirationMonthToString.length === 1 ? "0" + expirationMonthToString: expirationMonthToString} /{expirationYear.toLocaleString().slice(-2)}</span>
                 <span>{bank}</span>
             </div>
             <span>{owner}</span>
