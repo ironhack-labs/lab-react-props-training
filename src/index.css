@@ -1,13 +1,76 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  margin-left: 100px;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.idCard {
+  display: flex;
+  gap: 1rem;
+  border: 1px solid black;
+  margin: 5px 5px 10px 5px;
+}
+.details {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+}
+.details span {
+  font-weight: bold;
+}
+.singleLine {
+  border: 1px solid black;
+  width: 80%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+.cardsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 1rem;
+}
+.imageContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  margin-bottom: 20px;
+}
+.imageContainer img {
+  align-self: right;
+  height: 1.5rem;
+  width: 3.5rem;
+}
+.cardNumber {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  display: flex;
+}
+.expiration {
+  display: flex;
+  gap: 2rem;
+}
+.dotsContainer {
+  display: flex !important;
+  align-items: center;
+  gap: 0.2rem;
+}
+span {
+  font-size: 0.8rem;
 }
